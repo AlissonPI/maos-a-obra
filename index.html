@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mãos à Obra</title>
-<link rel="stylesheet" href="jogo/estilo.css?v=1798601128">
+<link rel="stylesheet" href="jogo/estilo.css?v=1798602377">
 </head>
 <body>
 <canvas id="tela"></canvas>
@@ -87,7 +87,7 @@
     </dl>
     <div class="perigo"><button data-acao="sairDoJogo">Salvar e voltar ao início</button><button id="trocar" data-acao="trocar" hidden>Largar esta obra</button><button id="resetar" data-acao="resetar" hidden>Resetar progresso</button></div>
     </div>
-    <p class="credito">Ruas inspiradas em Porto Alegre, traçadas sobre o mapa © colaboradores do OpenStreetMap.<br>Versão 1.5</p>
+    <p class="credito">Ruas inspiradas em Porto Alegre, traçadas sobre o mapa © colaboradores do OpenStreetMap.<br>Versão 1.6</p>
   </div>
 </main>
 
@@ -104,6 +104,8 @@
     <div class="pe-monitor"></div>
   </div>
 </div>
+
+<div id="voo" hidden><div class="aviao" aria-hidden="true"><svg viewBox="0 0 64 64" width="96" height="96"><path fill="#fff" d="M60 32c0-2.600-3-4-7-4H39L25 6h-6l7 22H14l-5-7H4l3 11-3 11h5l5-7h12l-7 22h6l14-22h14c4 0 7-1.400 7-4z"/></svg></div><p>Voando para</p><h1 id="voo-destino"></h1></div>
 
 <div id="tablet" class="fundo" hidden>
   <div class="cartao largo">
@@ -123,6 +125,6 @@
     <button data-acao="passear">Passear pela construção</button>
   </div>
 </div>
-<script src="jogo/jogo.js?v=1798601128"></script>
+<script src="jogo/jogo.js?v=1798602377"></script>
 </body>
 </html>

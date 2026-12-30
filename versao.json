@@ -1,20 +1,20 @@
 {
- "numero": 6,
- "nome": "1.5",
+ "numero": 7,
+ "nome": "1.6",
  "data": "2026-12-30",
- "novidades": "Versão 1.5. Ajudantes com preço fixo: você paga uma vez e eles não cobram mais por minuto",
+ "novidades": "Versão 1.6. Estados Unidos: depois de 10 obras diferentes, dá para viajar e construir a base secreta gigante no deserto.",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "154e57de918cecf5c068cfaa82df9aeaacc014de02dae79ec37f12686ad4ddbe"
+   "sha256": "f30efb187f02afdfc165e2959e70dc6f32f1e9fa00502e26961305050609b9a3"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "98e1170d2e661344329a4bcbb8284faf5c1b0339595df57b8d43523fa429d7f5"
+   "sha256": "6e991528456bf2277691360dd707e1ae3d42d53468a171fba0eed8c5deaa4ae1"
   },
   {
    "nome": "jogo/estilo.css",
-   "sha256": "3618c06905596df6c60c35c98825a369699324e49c606b90652c16c3e4583990"
+   "sha256": "d0be547494b426810c05ae6586f395196b3beb64163a53a11ceb4085ac434bf6"
   }
  ]
 }
