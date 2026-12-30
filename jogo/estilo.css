@@ -167,3 +167,8 @@ article dd { white-space: nowrap; }
 .apertada:not(.estreita) #menu .cartao:has(#teclas:not([hidden])) > #ajustes { grid-column: 1; }
 .apertada:not(.estreita) #menu .cartao:has(#teclas:not([hidden])) > #teclas { grid-column: 2; grid-row: 3 / span 2; }
 .baixa dl.teclas { margin: .5rem 0; gap: .1rem 1rem; font-size: .85rem; }
+
+/* firmeza da construção e a barra da solda, com a parte verde na hora certa de soltar */
+#firmeza.fraca { color: var(--laranja); font-weight: 700; } #firmeza.perigosa { color: #fff; background: #b3401a; font-weight: 700; padding: .2rem .5rem; border-radius: .35rem; }
+#trabalho.solda { width: 13rem; height: 1rem; background: linear-gradient(90deg, rgb(38 49 58 / .75) 53.1%, #3fae6a 53.1% 78.1%, #b3401a 78.1%); }
+#trabalho.solda i { background: transparent; border-right: .3rem solid #ffdf73; }

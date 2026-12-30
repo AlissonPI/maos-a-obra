@@ -1,19 +1,19 @@
 {
- "numero": 2,
+ "numero": 3,
  "data": "2026-12-29",
- "novidades": "Jogo se ajusta à tela, estacionamento no escritório, barulho de carro novo e bairros mais parecidos com Porto Alegre",
+ "novidades": "Obra mal feita agora pode desabar: cuide da solda, da grua e do material",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "a1daa3efa41aceeae79f6931ee45f5a9e263222c332133757ff0e82164b22410"
+   "sha256": "a52f08559e586435e1b8a3dacc47f17797c33c7e88238d25da2ee6a4a8a6a751"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "d9dddf8feb17348b0a088c3d7d1e6acbab2d925373b9cca864e25f3debc9447d"
+   "sha256": "921dce92f9539e5fba7848a771e987d7f8a2159cb1cff02db2ff0965aa9741f8"
   },
   {
    "nome": "jogo/estilo.css",
-   "sha256": "24b0eb4112e75ac5abfad0feb6384e6411e04abbfd0e94703921b171800b4a5c"
+   "sha256": "071550837a67feb97f87c24c5054c401ffe8812908baccf97efa85e4d66f7232"
   }
  ]
 }
