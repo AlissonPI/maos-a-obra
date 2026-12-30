@@ -1,16 +1,16 @@
 {
- "numero": 11,
- "nome": "2.0",
+ "numero": 12,
+ "nome": "2.1",
  "data": "2026-12-30",
- "novidades": "Versão 2.0. Os vidros das construções agora são transparentes.",
+ "novidades": "Versão 2.1. Shopping, hospital e aeroporto gigantes, base militar gigante em Porto Alegre e a base dos Estados Unidos muito maior, com montanha e foguete.",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "0617089b5d52abe84f14842f5a3b1568f5bb473ce6f3f5f2eaa70a6ef1382717"
+   "sha256": "ca2aab5ef9eae906a7cdefbb1002544c5edd8f885116a731b032baa973d44462"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "d432b6635e6d41804b2330b80dc0d4544e852fdfff9161ee491438dacf06b660"
+   "sha256": "f47324c74ea68daccd82e44c7b266a8992ba4e4f7ff9702809272f5017bef532"
   },
   {
    "nome": "jogo/estilo.css",
