@@ -1,20 +1,20 @@
 {
- "numero": 9,
- "nome": "1.8",
+ "numero": 10,
+ "nome": "1.9",
  "data": "2026-12-30",
- "novidades": "Versão 1.8. Cinco máquinas novas, guindaste e escavadeira refeitos, bonecos trocam de ferramenta, economia mais equilibrada e o jogo não pausa mais com Alt Tab.",
+ "novidades": "Versão 1.9. As obras entregues saem da lista de serviços e ficam como concluídas.",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "1d180420f71829ac19c515cb22a02c42e862698f8aa8a7440a3d7b0b9677df1e"
+   "sha256": "cbe5f79009077dc09b51d0297534e57dd297f26d5f801b2e2a99e3a50b9897e8"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "9a5bbf885b19f0189ce3a7a5421f18c9cc4621de4027062401fa511d2f717c24"
+   "sha256": "48d3d11d32923e5cc8905660f1572da85d28efe0ef0c4f4b8f9c1628f7df7904"
   },
   {
    "nome": "jogo/estilo.css",
-   "sha256": "d0be547494b426810c05ae6586f395196b3beb64163a53a11ceb4085ac434bf6"
+   "sha256": "d57d49c298e0a0218a33a1aa8b46fb6553e5a64c4d703b9da6cfb54df5f5f361"
   }
  ]
 }

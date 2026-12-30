@@ -207,3 +207,8 @@ article dd { white-space: nowrap; }
 #voo .aviao { animation: voar 2.8s ease-in-out both; }
 @keyframes voar { from { transform: translate(-45vw, 5rem) rotate(-8deg); } to { transform: translate(45vw, -5rem) rotate(-8deg); } }
 @media (prefers-reduced-motion: reduce) { #voo .aviao { animation: none; } }
+.concluidas { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem; }
+.concluidas li { display: grid; grid-template-columns: 1.375rem 1fr; column-gap: .5rem; align-items: center; padding: .5rem .75rem; border-radius: .5rem; background: #dcefe3; color: #1d4a37; }
+.concluidas li::before { content: '✓'; grid-row: 1 / 3; font-weight: 800; font-size: 1.125rem; color: #22776c; }
+.concluidas small { grid-column: 2; }
+#servicos .pronto { margin: 0; font-weight: 700; }
