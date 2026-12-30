@@ -1,16 +1,16 @@
 {
- "numero": 8,
- "nome": "1.7",
+ "numero": 9,
+ "nome": "1.8",
  "data": "2026-12-30",
- "novidades": "Versão 1.7. O mapa gira para onde você olha, e a base secreta ganhou arsenal, carros militares, aviões de carga e helicópteros.",
+ "novidades": "Versão 1.8. Cinco máquinas novas, guindaste e escavadeira refeitos, bonecos trocam de ferramenta, economia mais equilibrada e o jogo não pausa mais com Alt Tab.",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "5f882a344fb8a164837d2fa9c391b51d813f40c9eba0ea1fa9c038ca8531cd8a"
+   "sha256": "1d180420f71829ac19c515cb22a02c42e862698f8aa8a7440a3d7b0b9677df1e"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "1cca2b952848d7e4d8b37f213976d9d2d1145453869d24329fe5bbd5ae7f9335"
+   "sha256": "9a5bbf885b19f0189ce3a7a5421f18c9cc4621de4027062401fa511d2f717c24"
   },
   {
    "nome": "jogo/estilo.css",
