@@ -1,16 +1,16 @@
 {
- "numero": 7,
- "nome": "1.6",
+ "numero": 8,
+ "nome": "1.7",
  "data": "2026-12-30",
- "novidades": "Versão 1.6. Estados Unidos: depois de 10 obras diferentes, dá para viajar e construir a base secreta gigante no deserto.",
+ "novidades": "Versão 1.7. O mapa gira para onde você olha, e a base secreta ganhou arsenal, carros militares, aviões de carga e helicópteros.",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "f30efb187f02afdfc165e2959e70dc6f32f1e9fa00502e26961305050609b9a3"
+   "sha256": "5f882a344fb8a164837d2fa9c391b51d813f40c9eba0ea1fa9c038ca8531cd8a"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "6e991528456bf2277691360dd707e1ae3d42d53468a171fba0eed8c5deaa4ae1"
+   "sha256": "1cca2b952848d7e4d8b37f213976d9d2d1145453869d24329fe5bbd5ae7f9335"
   },
   {
    "nome": "jogo/estilo.css",
