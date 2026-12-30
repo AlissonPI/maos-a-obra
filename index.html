@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mãos à Obra</title>
+<link rel="stylesheet" href="jogo/estilo.css?v=1798588803">
+</head>
+<body>
+<canvas id="tela"></canvas>
+<i id="mira" hidden></i>
+
+<div id="hud" hidden>
+  <section id="painel">
+    <small id="etapa"></small>
+    <h2 id="tarefa"></h2>
+    <div class="linha"><span>Progresso</span><b id="num"></b></div><div class="barra"><i id="barra"></i></div>
+    <div id="carga"><div class="linha"><span>Terra no cesto</span><b id="num-carga"></b></div><div class="barra terra"><i id="barra-carga"></i></div></div>
+    <p id="estoque"></p>
+    <p id="relogio"></p>
+  </section>
+  <section id="pedido" hidden></section>
+  <div id="caixa"><b id="dinheiro"></b><small>Tab abre o tablet</small></div>
+  <b id="sala-hud" hidden></b>
+  <canvas id="mapa" width="200" height="200" hidden></canvas>
+  <b id="velocidade" hidden></b>
+  <div id="lugar" hidden><b id="lugar-rua"></b><span id="lugar-bairro"></span></div>
+  <canvas id="mapao" width="1000" height="860" hidden></canvas>
+  <p id="aviso" hidden></p>
+  <div id="centro">
+    <ol id="fios" hidden></ol>
+    <div id="trabalho" hidden><i></i></div>
+  </div>
+  <div id="baixo">
+    <ul id="cores" hidden></ul>
+    <p id="extra" hidden></p>
+    <p id="dica" hidden></p>
+  </div>
+</div>
+
+<main id="menu" class="fundo">
+  <div class="cartao">
+    <h1>Mãos à Obra</h1>
+    <p id="subtitulo"></p>
+    <section id="tela-inicio" class="escolha">
+      <button class="principal" data-acao="ir" data-v="solo">Single player</button>
+      <button class="principal" data-acao="ir" data-v="multi">Multiplayer</button>
+      <div class="copias"><button data-acao="copiarSaves">Guardar cópia dos saves</button><button data-acao="trazerSaves">Trazer saves de um arquivo</button><input type="file" id="arquivo-saves" accept=".json,application/json" hidden></div>
+    </section>
+    <section id="tela-solo" class="escolha" hidden>
+      <button class="principal" data-acao="saves" data-v="novo">Novo jogo</button>
+      <button id="continuar" class="principal" data-acao="saves" data-v="continuar">Continuar</button>
+      <button id="voltar-solo" data-acao="ir" data-v="inicio">Voltar</button>
+    </section>
+    <section id="tela-saves" hidden>
+      <div id="saves"></div>
+      <button data-acao="ir" data-v="solo" id="voltar-saves">Voltar</button>
+    </section>
+    <section id="tela-multi" hidden>
+      <label class="campo">Seu nome<input id="nome-jogador" maxlength="14" placeholder="Pedreiro" autocomplete="off"></label>
+      <button class="principal" data-acao="ir" data-v="sala">Criar uma sala</button>
+      <label class="campo">Código da sala do seu amigo<input id="codigo-sala" maxlength="8" placeholder="ABCDE" autocomplete="off" spellcheck="false"></label>
+      <button class="principal" data-acao="entrarSala">Entrar na sala</button>
+      <button data-acao="ir" data-v="inicio">Voltar</button>
+      <button id="cancelar" data-acao="cancelar" hidden>Cancelar</button>
+    </section>
+    <p id="rede-aviso" hidden></p>
+    <section id="pausa" hidden>
+      <button id="comecar" class="principal" data-acao="comecar"></button>
+      <div id="sala-pausa" hidden><p>Código da sala: <b id="sala-codigo"></b> <button data-acao="copiar">Copiar código</button></p><ul id="sala-gente"></ul></div>
+    </section>
+    <div id="ajustes">
+    <div class="ajuste"><label for="sens">Sensibilidade do mouse</label><output id="sens-valor"></output><input id="sens" type="range"></div>
+    <div class="ajuste"><label for="vol">Volume</label><output id="vol-valor"></output><input id="vol" type="range" min="0" max="1" step="0.05"></div>
+    <div class="qualidade"><span>Gráfico</span><button data-acao="qualidade" data-v="leve">Leve</button><button data-acao="qualidade" data-v="bonito">Bonito</button></div>
+    </div>
+    <div id="teclas">
+    <dl class="teclas">
+      <dt>W A S D</dt><dd>andar</dd><dt>Clique ou E</dt><dd>trabalhar</dd><dt>F</dt><dd>entrar e sair de máquinas</dd><dt>Tab</dt><dd>tablet: compras e equipe</dd>
+      <dt>R</dt><dd>girar o móvel; no carro, muda a câmera</dd><dt>M</dt><dd>mapa da cidade</dd><dt>Shift</dt><dd>correr</dd><dt>Espaço</dt><dd>pular</dd><dt>+ e −</dt><dd>sensibilidade</dd><dt>Esc</dt><dd>pausar</dd>
+    </dl>
+    <div class="perigo"><button data-acao="sairDoJogo">Salvar e voltar ao início</button><button id="trocar" data-acao="trocar" hidden>Largar esta obra</button><button id="resetar" data-acao="resetar" hidden>Resetar progresso</button></div>
+    </div>
+    <p class="credito">Ruas inspiradas em Porto Alegre, traçadas sobre o mapa © colaboradores do OpenStreetMap.<br>Versão de 29/12/2026 às 21:00</p>
+  </div>
+</main>
+
+<div id="escritorio" class="fundo" hidden>
+  <div class="monitor">
+    <div class="tela-pc">
+      <header class="barra-pc"><b>Serviços disponíveis</b><span>Caixa: <b id="caixa-escritorio"></b></span><button data-acao="fechar" aria-label="Levantar do computador">Levantar</button></header>
+      <div class="pagina">
+        <p>Escolha quem vai te contratar. O sinal cai na hora para você comprar material e montar a equipe.</p>
+        <p id="servico-atual" hidden></p>
+        <div id="servicos"></div>
+      </div>
+    </div>
+    <div class="pe-monitor"></div>
+  </div>
+</div>
+
+<div id="tablet" class="fundo" hidden>
+  <div class="cartao largo">
+    <header><h1>Tablet da obra</h1><b id="caixa-tablet"></b></header>
+    <nav><button data-acao="aba" data-v="material">Material</button><button data-acao="aba" data-v="moveis">Móveis</button><button data-acao="aba" data-v="equipe">Equipe</button><button data-acao="aba" data-v="maquinas">Máquinas</button><button data-acao="aba" data-v="contas">Contas</button></nav>
+    <div id="conteudo"></div>
+    <button class="principal" data-acao="fechar">Voltar para a obra</button>
+  </div>
+</div>
+
+<div id="fim" class="fundo" hidden>
+  <div class="cartao">
+    <h1 id="fim-titulo"></h1>
+    <p id="fim-tempo"></p>
+    <dl id="fim-contas" class="contas"></dl>
+    <button class="principal" data-acao="escritorio">Voltar ao escritório</button>
+    <button data-acao="passear">Passear pela construção</button>
+  </div>
+</div>
+<script src="jogo/jogo.js?v=1798588803"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+ "numero": 1,
+ "data": "2026-12-29",
+ "novidades": "Primeira versão do programa.",
+ "arquivos": [
+  {
+   "nome": "index.html",
+   "sha256": "4c20d58e101c617d6a487217a1381ebb7d911096b524007aa602f2023d309d93"
+  },
+  {
+   "nome": "jogo/jogo.js",
+   "sha256": "4421516651d07090068fac42fc74114eef8375dbac1232c107233cf6c62e9192"
+  },
+  {
+   "nome": "jogo/estilo.css",
+   "sha256": "a17478ecc8b1fade0b228c5cbb4499d50839d062a8d6494b9879aefbcda8a361"
+  }
+ ]
+}
