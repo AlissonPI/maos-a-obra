@@ -1,19 +1,19 @@
 {
- "numero": 1,
+ "numero": 2,
  "data": "2026-12-29",
- "novidades": "Primeira versão do programa.",
+ "novidades": "Jogo se ajusta à tela, estacionamento no escritório, barulho de carro novo e bairros mais parecidos com Porto Alegre",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "4c20d58e101c617d6a487217a1381ebb7d911096b524007aa602f2023d309d93"
+   "sha256": "a1daa3efa41aceeae79f6931ee45f5a9e263222c332133757ff0e82164b22410"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "4421516651d07090068fac42fc74114eef8375dbac1232c107233cf6c62e9192"
+   "sha256": "d9dddf8feb17348b0a088c3d7d1e6acbab2d925373b9cca864e25f3debc9447d"
   },
   {
    "nome": "jogo/estilo.css",
-   "sha256": "a17478ecc8b1fade0b228c5cbb4499d50839d062a8d6494b9879aefbcda8a361"
+   "sha256": "24b0eb4112e75ac5abfad0feb6384e6411e04abbfd0e94703921b171800b4a5c"
   }
  ]
 }
