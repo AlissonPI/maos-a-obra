@@ -1,16 +1,16 @@
 {
- "numero": 5,
- "nome": "1.4",
+ "numero": 6,
+ "nome": "1.5",
  "data": "2026-12-30",
- "novidades": "Versão 1.4. Tela de início nova, com a cidade ao vivo e os carros passando no fundo",
+ "novidades": "Versão 1.5. Ajudantes com preço fixo: você paga uma vez e eles não cobram mais por minuto",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "f7c5eb92d6c9b2b127e44fa3e73d67f954b99701a1c4a4feae41b86b4b1907ad"
+   "sha256": "154e57de918cecf5c068cfaa82df9aeaacc014de02dae79ec37f12686ad4ddbe"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "263e24263b0989768711255099105be725f2de7059d96dab337cb3f5eaf0c377"
+   "sha256": "98e1170d2e661344329a4bcbb8284faf5c1b0339595df57b8d43523fa429d7f5"
   },
   {
    "nome": "jogo/estilo.css",
