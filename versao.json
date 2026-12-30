@@ -1,16 +1,16 @@
 {
- "numero": 10,
- "nome": "1.9",
+ "numero": 11,
+ "nome": "2.0",
  "data": "2026-12-30",
- "novidades": "Versão 1.9. As obras entregues saem da lista de serviços e ficam como concluídas.",
+ "novidades": "Versão 2.0. Os vidros das construções agora são transparentes.",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "cbe5f79009077dc09b51d0297534e57dd297f26d5f801b2e2a99e3a50b9897e8"
+   "sha256": "0617089b5d52abe84f14842f5a3b1568f5bb473ce6f3f5f2eaa70a6ef1382717"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "48d3d11d32923e5cc8905660f1572da85d28efe0ef0c4f4b8f9c1628f7df7904"
+   "sha256": "d432b6635e6d41804b2330b80dc0d4544e852fdfff9161ee491438dacf06b660"
   },
   {
    "nome": "jogo/estilo.css",
