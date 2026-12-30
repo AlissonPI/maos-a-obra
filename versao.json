@@ -1,20 +1,20 @@
 {
- "numero": 4,
- "nome": "1.3",
- "data": "2026-12-29",
- "novidades": "Versão 1.3. O menu agora mostra o número da versão",
+ "numero": 5,
+ "nome": "1.4",
+ "data": "2026-12-30",
+ "novidades": "Versão 1.4. Tela de início nova, com a cidade ao vivo e os carros passando no fundo",
  "arquivos": [
   {
    "nome": "index.html",
-   "sha256": "0ee4053325295369f709afd089217794dae36ac3063b602b405bacd708b55e17"
+   "sha256": "f7c5eb92d6c9b2b127e44fa3e73d67f954b99701a1c4a4feae41b86b4b1907ad"
   },
   {
    "nome": "jogo/jogo.js",
-   "sha256": "17378da559a4f5823bfec874dda679bec88d45e732e9407f618ea7fa9c474b01"
+   "sha256": "263e24263b0989768711255099105be725f2de7059d96dab337cb3f5eaf0c377"
   },
   {
    "nome": "jogo/estilo.css",
-   "sha256": "071550837a67feb97f87c24c5054c401ffe8812908baccf97efa85e4d66f7232"
+   "sha256": "3618c06905596df6c60c35c98825a369699324e49c606b90652c16c3e4583990"
   }
  ]
 }

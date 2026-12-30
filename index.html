@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mãos à Obra</title>
-<link rel="stylesheet" href="jogo/estilo.css?v=1798596555">
+<link rel="stylesheet" href="jogo/estilo.css?v=1798600113">
 </head>
 <body>
 <canvas id="tela"></canvas>
@@ -40,13 +40,18 @@
 </div>
 
 <main id="menu" class="fundo">
+  <i id="cortina"></i>
   <div class="cartao">
     <h1>Mãos à Obra</h1>
     <p id="subtitulo"></p>
     <section id="tela-inicio" class="escolha">
-      <button class="principal" data-acao="ir" data-v="solo">Single player</button>
-      <button class="principal" data-acao="ir" data-v="multi">Multiplayer</button>
+      <button class="principal" data-acao="ir" data-v="solo">Single player<small>Sua empresa, seu ritmo</small></button>
+      <button class="principal" data-acao="ir" data-v="multi">Multiplayer<small>Até 8 amigos na mesma obra</small></button>
+      <button class="leve" data-acao="ir" data-v="ajustes">Ajustes</button>
+    </section>
+    <section id="tela-ajustes" hidden>
       <div class="copias"><button data-acao="copiarSaves">Guardar cópia dos saves</button><button data-acao="trazerSaves">Trazer saves de um arquivo</button><input type="file" id="arquivo-saves" accept=".json,application/json" hidden></div>
+      <button data-acao="ir" data-v="inicio">Voltar</button>
     </section>
     <section id="tela-solo" class="escolha" hidden>
       <button class="principal" data-acao="saves" data-v="novo">Novo jogo</button>
@@ -82,7 +87,7 @@
     </dl>
     <div class="perigo"><button data-acao="sairDoJogo">Salvar e voltar ao início</button><button id="trocar" data-acao="trocar" hidden>Largar esta obra</button><button id="resetar" data-acao="resetar" hidden>Resetar progresso</button></div>
     </div>
-    <p class="credito">Ruas inspiradas em Porto Alegre, traçadas sobre o mapa © colaboradores do OpenStreetMap.<br>Versão 1.3</p>
+    <p class="credito">Ruas inspiradas em Porto Alegre, traçadas sobre o mapa © colaboradores do OpenStreetMap.<br>Versão 1.4</p>
   </div>
 </main>
 
@@ -118,6 +123,6 @@
     <button data-acao="passear">Passear pela construção</button>
   </div>
 </div>
-<script src="jogo/jogo.js?v=1798596555"></script>
+<script src="jogo/jogo.js?v=1798600113"></script>
 </body>
 </html>
